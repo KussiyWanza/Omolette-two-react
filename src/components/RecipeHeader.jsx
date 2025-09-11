@@ -2,7 +2,7 @@ function RecipeHeader() {
   return (
     <div>
       <img
-        className="w-[45rem] h-[15rem] object-center rounded-2xl flex justify-self-center"
+        className="w-[45rem] h-[25rem] object-center rounded-2xl flex justify-self-center"
         src="/public/omolette.jpg"
         alt="An egg omolette"
       ></img>
